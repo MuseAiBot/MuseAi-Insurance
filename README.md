@@ -1,6 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Insurance&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Insurance banner" />
 # MuseAi-Insurance
+![MuseAi Insurance hero banner](assets/hero.svg)
 > AI Insurance — a draft toolkit for planning a customer-controlled AI-workspace rebuild without handing over credentials.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
