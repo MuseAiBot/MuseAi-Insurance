@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Insurance
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "AI Insurance — a draft toolkit for planning a customer-controlled AI-workspace rebuild without handing over credentials."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Insurance"
+url: "https://museaibot.github.io/MuseAi-Insurance/"
+license: MIT
+keywords:
+  - insurance
+  - muse-ai
+  - museaibot
